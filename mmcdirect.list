@@ -104,3 +104,8 @@ DOMAIN-SUFFIX,dl.playstation.net
 
 # Speed tests measure the local line
 DOMAIN-KEYWORD,speedtest
+
+# Bambu Lab (China region / domestic printer MQTT must stay direct ahead of proxy.list)
+DOMAIN,cn.mqtt.bambulab.com
+DOMAIN-SUFFIX,bambulab.cn
+DOMAIN-SUFFIX,makerworld.com.cn

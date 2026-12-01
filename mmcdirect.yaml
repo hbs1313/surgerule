@@ -76,3 +76,6 @@ payload:
   - "DOMAIN-SUFFIX,argus.shopifycloud.com"
   - "DOMAIN-SUFFIX,dl.playstation.net"
   - "DOMAIN-KEYWORD,speedtest"
+  - "DOMAIN,cn.mqtt.bambulab.com"
+  - "DOMAIN-SUFFIX,bambulab.cn"
+  - "DOMAIN-SUFFIX,makerworld.com.cn"
