@@ -20,3 +20,6 @@ DOMAIN-SUFFIX,lzcdn31.com
 DOMAIN-SUFFIX,makerworld.com
 DOMAIN-SUFFIX,bblmw.com
 DOMAIN-SUFFIX,bambulab.com
+
+# KIE AI: route via BAGE HK/JP (Proxy) instead of fixed AI-69
+DOMAIN-SUFFIX,kie.ai
