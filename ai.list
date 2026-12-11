@@ -112,8 +112,15 @@ DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,challenges.cloudflare.com
 
 # Other AI services used in this network
-# muse.ai migrated to skiv.com; cover both product domains.
+# Meta Muse / Meta AI (muse.ai + Meta AI API, WebSockets, and user-content sandboxes)
+# auth.meta.com / accountscenter.meta.com / facebook.com stay on Work-US (agg-workus-nr.list).
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+# skiv.com (former muse.ai video hosting product)
 DOMAIN-SUFFIX,skiv.com
 DOMAIN-SUFFIX,litellm.ai
 DOMAIN-SUFFIX,typesafe.ai
