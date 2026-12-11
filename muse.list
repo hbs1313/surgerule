@@ -1,0 +1,25 @@
+# NAME: Meta & Muse
+# AUTHOR: ben
+# UPDATED: 2026-12-10
+# NOTE: Meta Muse (muse.ai / meta.ai) and Meta account/AI infrastructure.
+# Policy: bound to ipburger-https (US residential IP) in Surge configs.
+# Facebook / Instagram social & ads stay on Work-US (agg-workus-nr.list).
+
+# Muse web & desktop app
+DOMAIN-SUFFIX,muse.ai
+# Meta AI / Hatch API, WebSockets, uploads, VMs & user-content sandboxes
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+# Meta account, auth, Accounts Center, Graph & AI hub (accounts/auth/accountscenter/graph/ai.meta.com)
+DOMAIN-SUFFIX,meta.com
+# Muse / Meta AI realtime & shortwave endpoints hosted under facebook.com
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,genai-kepler-realtime.facebook.com
+DOMAIN,genai-waveform-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,mo-realtime.facebook.com
+DOMAIN,wearable-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com

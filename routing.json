@@ -107,6 +107,11 @@
    "mihomo": "full",
    "description": "Spectrum 账户及 CDN；出口由私有配置绑定"
   },
+  "muse": {
+   "category": "dedicated",
+   "mihomo": "full",
+   "description": "Meta / Muse 服务、账号与 AI 端点；出口由私有配置绑定（ipburger-https）"
+  },
   "usiptv": {
    "category": "dedicated",
    "mihomo": "full",
