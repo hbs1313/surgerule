@@ -11,3 +11,4 @@ payload:
   - "IP-CIDR,54.241.130.169/32,no-resolve"
   - "IP-CIDR,38.127.23.121/32,no-resolve"
   - "DOMAIN-SUFFIX,ziniao.com"
+  - "DOMAIN-SUFFIX,zibird.net"

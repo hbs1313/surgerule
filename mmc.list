@@ -18,27 +18,15 @@ DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,wisprflow.ai
 
 # Business and operations
-DOMAIN-SUFFIX,memorecool.com
 DOMAIN-SUFFIX,ideehome.com
 DOMAIN-SUFFIX,comax.ai
 DOMAIN-SUFFIX,ibluepage.com
 DOMAIN-SUFFIX,avaskaccounting.co.uk
-DOMAIN-SUFFIX,crateandbarrel.com
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN,equaldcdn.com
-DOMAIN-SUFFIX,homedepot.com
-DOMAIN-SUFFIX,lowes.com
-DOMAIN-SUFFIX,houzz.com
-DOMAIN-SUFFIX,larksuite.com
-DOMAIN-SUFFIX,nextinsurance.com
-DOMAIN-SUFFIX,office.com
-DOMAIN-SUFFIX,overstock.com
-DOMAIN-SUFFIX,potterybarn.com
 DOMAIN-SUFFIX,rainforestapi.com
-DOMAIN-KEYWORD,relayfi
 DOMAIN-SUFFIX,tmdn.org
 DOMAIN-SUFFIX,vesselfinder.com
-DOMAIN-SUFFIX,westelm.com
 
 # Developer and SaaS services
 DOMAIN-SUFFIX,bloomberg.com
@@ -46,12 +34,12 @@ DOMAIN-SUFFIX,greasyfork.org
 DOMAIN-SUFFIX,influxdata.com
 DOMAIN-SUFFIX,metamask.io
 DOMAIN-SUFFIX,monica.im
-DOMAIN-SUFFIX,nvidia.com
-DOMAIN-SUFFIX,porkbun.com
 DOMAIN-SUFFIX,pusher.com
 DOMAIN-SUFFIX,workers.dev
 
 # Media
-DOMAIN-SUFFIX,grammarly.io
 DOMAIN-SUFFIX,vimeo.com
 DOMAIN-SUFFIX,vimeocdn.com
+DOMAIN-SUFFIX,vesselfinder.net
+DOMAIN-SUFFIX,pacvue.com
+DOMAIN-SUFFIX,adbadger.com

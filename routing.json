@@ -186,6 +186,11 @@
    "category": "client-direct",
    "mihomo": "full",
    "description": "国内 CDN 直连例外；补 ChinaIPs 漏网、避免落到境外出口"
+  },
+  "us-residential": {
+   "category": "dedicated",
+   "mihomo": "full",
+   "description": "美区强风控电商、CF控制台及配套反爬验证域；出口由私有配置绑定（Work-US-住宅）"
   }
  },
  "rules": [

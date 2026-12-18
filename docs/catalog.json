@@ -59,12 +59,12 @@
       "mihomo": "full",
       "description": "其他 AI 与单组兼容列表；不是所有子表的完整并集",
       "source": "ai.list",
-      "surge_rules": 137,
+      "surge_rules": 136,
       "mihomo_file": "ai.yaml",
-      "mihomo_rules": 137,
+      "mihomo_rules": 136,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "65a24baf5c4e17f6c1870a51d6ca8fc45cbdcf20281ccd25ae4bc73c90c2ebc1"
+      "active_rules_sha256": "6e4a3647112733ed7f3fb2f2dd84979b1673166617be1d5da536cb237d3445fb"
     },
     {
       "name": "us",
@@ -85,12 +85,12 @@
       "mihomo": "full",
       "description": "个人及业务站点，沿用 Work-US",
       "source": "ben.list",
-      "surge_rules": 56,
+      "surge_rules": 42,
       "mihomo_file": "ben.yaml",
-      "mihomo_rules": 56,
+      "mihomo_rules": 42,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "98a4cda934b5f7084234cd23d7925a181be471ba8f6576c3aa20ad8a69b68f75"
+      "active_rules_sha256": "e1e644524e828732e1ddb52f6d263ed4e6e189c0f14936bd91959a6a50d017c4"
     },
     {
       "name": "mmc",
@@ -98,12 +98,12 @@
       "mihomo": "full",
       "description": "业务、网络及 SaaS 站点，沿用 Work-US",
       "source": "mmc.list",
-      "surge_rules": 45,
+      "surge_rules": 33,
       "mihomo_file": "mmc.yaml",
-      "mihomo_rules": 45,
+      "mihomo_rules": 33,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "376b4aaa5ff4fedd0904685c32775e0e943bb6a8a66e6d409a406fd9654f4d32"
+      "active_rules_sha256": "ba18144c333549e66c879b4961b08f79e5a2bf92467f50b3f561f8f180f169d0"
     },
     {
       "name": "twitter",
@@ -137,12 +137,12 @@
       "mihomo": "full",
       "description": "普通代理例外；未纳入共享业务顺序",
       "source": "proxy.list",
-      "surge_rules": 11,
+      "surge_rules": 13,
       "mihomo_file": "proxy.yaml",
-      "mihomo_rules": 11,
+      "mihomo_rules": 13,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "4192e8a10d015926c57af0849dfedae7638fc7a422d065be23619b6afc7d9816"
+      "active_rules_sha256": "7e3c7025807ba29f4fbfd0994a567db1239a40d6d2c09cdb2fa48d3bb614b016"
     },
     {
       "name": "tv",
@@ -163,12 +163,12 @@
       "mihomo": "full",
       "description": "紫鸟客户端与服务；默认留在本地处理",
       "source": "ziniao.list",
-      "surge_rules": 12,
+      "surge_rules": 13,
       "mihomo_file": "ziniao.yaml",
-      "mihomo_rules": 12,
+      "mihomo_rules": 13,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "9aec4556fe1d2c77e0ed6e3c651164ea3648a26faf5240e3278d786cbfbc1848"
+      "active_rules_sha256": "73e8b3796289b37e1a55c803aef9b43a923a82d3345b149f77169e2f63a75d2f"
     },
     {
       "name": "mmcdirect",
@@ -176,12 +176,12 @@
       "mihomo": "full",
       "description": "本地直连例外；不要整表接管到境外 Hub",
       "source": "mmcdirect.list",
-      "surge_rules": 77,
+      "surge_rules": 97,
       "mihomo_file": "mmcdirect.yaml",
-      "mihomo_rules": 77,
+      "mihomo_rules": 97,
       "excluded_types": [],
       "excluded_count": 0,
-      "active_rules_sha256": "252775bba79be7eed47c2dac2022e0985f708fa87a5ef0d47d96efd70bc7aa87"
+      "active_rules_sha256": "b8ccad6e41ed0ea47b9841b52444305a80515b35686ded54548a06793799808e"
     },
     {
       "name": "capcut",
@@ -275,6 +275,19 @@
       "excluded_types": [],
       "excluded_count": 0,
       "active_rules_sha256": "bc16effc681021fb594184d74f9fd11e37f224571f28d9422ea7c81a2ccfcfdd"
+    },
+    {
+      "name": "muse",
+      "category": "dedicated",
+      "mihomo": "full",
+      "description": "Meta / Muse 服务、账号与 AI 端点；出口由私有配置绑定（ipburger-https）",
+      "source": "muse.list",
+      "surge_rules": 14,
+      "mihomo_file": "muse.yaml",
+      "mihomo_rules": 14,
+      "excluded_types": [],
+      "excluded_count": 0,
+      "active_rules_sha256": "da9c980607ced896439f206612accf450ef98c55fc47a4082ada903d4422abd1"
     },
     {
       "name": "usiptv",
@@ -491,6 +504,19 @@
       "excluded_types": [],
       "excluded_count": 0,
       "active_rules_sha256": "25e98a59698cb7ac300450553f218e4eaace9c6c05f4df4e8c6c7f296911b75e"
+    },
+    {
+      "name": "us-residential",
+      "category": "dedicated",
+      "mihomo": "full",
+      "description": "美区强风控电商、CF控制台及配套反爬验证域；出口由私有配置绑定（Work-US-住宅）",
+      "source": "us-residential.list",
+      "surge_rules": 28,
+      "mihomo_file": "us-residential.yaml",
+      "mihomo_rules": 28,
+      "excluded_types": [],
+      "excluded_count": 0,
+      "active_rules_sha256": "1edb2a0417547d1a5c033c41dc68322debed83f1141817a7395e4f1e66f64bca"
     }
   ]
 }
